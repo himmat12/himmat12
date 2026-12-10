@@ -1,17 +1,17 @@
 # Hi, I'm Himmat Rai 👋
 
-**CS undergrad & chronic thinker who likes to build understanding from first principles.**
+**CS undergrad & chronic thinker building understanding from first principles - from hardware physics and OS kernels to cryptography and distributed systems.**
 
-I build backend and infrastructure focused projects, with interests in Cryptography, Machine Learning, privacy-preserving inference, and systems engineering.
+I'm fascinated by how computing works across the entire vertical stack: how physical laws and registers store state, how kernels orchestrate hardware, and how we can optimize complexity or encode information beyond classical paradigms.
 
-I recently completed a Software Engineering placement at **NEXT**, where I contributed to production supply-chain logistics systems using C#, ASP.NET Core, SQL Server, Azure, and REST APIs. My work included backend development, database design, secure service migrations, testing, deployment, and technical documentation.
+Alongside my systems curiosity, I build production backend and infrastructure software. I recently completed a year long Software Developer placement at NEXT, where I engineered supply chain logistics systems using C#, ASP.NET Core, SQL Server, Azure, and REST APIs working across backend architecture, database design, secure service migrations, CI/CD pipelines, and production debugging.
 
-## Research Interests
+## What excites me?
 
-- Privacy-preserving inference 
-- Post Quantum Cryptography
-- Fully Homomorphic Encryption
-- Computational Complexity (P vs NP)
+- **Systems & Hardware Fundamentals**: Silicon-to-software architecture, OS kernels, hardware-aware optimization, and non-binary / physics-based computing models
+- **Security & Cryptography**: Post-Quantum Cryptography (PQC) and Fully Homomorphic Encryption (FHE)
+- **Private & Edge AI**: Privacy-preserving inference and low-footprint local execution
+- **Theoretical CS**: Computational complexity (P vs. NP) and algorithmic efficiency
 
 ## Projects
 

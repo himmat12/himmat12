@@ -6,13 +6,12 @@ I build backend services and infrastructure focused projects, with interests in 
 
 I recently completed a Software Engineering placement at **NEXT**, where I contributed to production supply-chain logistics systems using C#, ASP.NET Core, SQL Server, Azure, and REST APIs. My work included backend development, database design, secure service migrations, testing, deployment, and technical documentation.
 
-## Current Focus
+## Research Interests
 
-- Backend and distributed systems engineering
-- Linux, Docker, networking, and self-hosted infrastructure
-- Reliable APIs, databases, and secure service integration
-- Privacy-preserving LLM inference and systems performance
-- Algorithms, data structures, and systems programming
+- Privacy-preserving inference 
+- Post Quantum Cryptography
+- Fully Homomorphic Encryption
+- Computational Complexity (P vs NP)
 
 ## Projects
 

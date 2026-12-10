@@ -1,8 +1,8 @@
 # Hi, I'm Himmat Rai 👋
 
-**Computer Science student at De Montfort University · Software Engineer · Systems and AI Infrastructure Enthusiast**
+**CS undergrad & chronic thinker who likes to build understanding from first principles.**
 
-I build backend services and infrastructure focused projects, with interests in distributed systems, secure software delivery, privacy-preserving AI, and performance systems engineering.
+I build backend and infrastructure focused projects, with interests in Cryptography, Machine Learning, privacy-preserving inference, and systems engineering.
 
 I recently completed a Software Engineering placement at **NEXT**, where I contributed to production supply-chain logistics systems using C#, ASP.NET Core, SQL Server, Azure, and REST APIs. My work included backend development, database design, secure service migrations, testing, deployment, and technical documentation.
 
@@ -23,20 +23,6 @@ I recently completed a Software Engineering placement at **NEXT**, where I contr
 
 - **[Medical AI Triage - Realtime Conversational Voice Bot POC](https://github.com/himmat12/medical-ai-triage-poc.git)**  
   A real-time conversational medical voicebot prototype powered by Infremedica Engine API and built with Python, FastAPI, SQLite, Pipecat, Daily, and STT, LLM, and TTS audio processing pipeline for structured patient-intake workflows and triage.
-
-## Tech
-
-| Technical Area                | Skills                                                                                                              |
-| ----------------------------- | ------------------------------------------------------------------------------------------------------------------- |
-| Programming Languages         | Python, C#, SQL, JavaScript, TypeScript                                                                             |
-| Backend Development           | ASP.NET Core, FastAPI, REST API Development                                                                         |
-| Databases & Caching           | SQL Server, PostgreSQL, SQLite, Redis                                                                               |
-| DevOps & Infrastructure       | Docker, Linux, GitHub Actions, Azure DevOps, Tailscale                                                              |
-| Data Analysis & Visualisation | Pandas, NumPy, Matplotlib, Exploratory Data Analysis (EDA), Notebooks                                               |
-| Data Engineering              | Apache Spark, Extract, Transform, Load (ETL), Data Preparation                                                      |
-| Data Preprocessing            | Data Cleaning, Missing-Value Imputation, Categorical Encoding, Feature Scaling, Data Indexing, Train/Test Splitting |
-| Machine Learning              | Supervised Learning, Classification, Regression, Model Training, Prediction                                         |
-| Model Evaluation              | Cross-Validaiton, Accuracy, Precision, Recall, F1 Score, Confusion Matrices                                                           |
 
 ## Connect
 
